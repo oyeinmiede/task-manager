@@ -1,0 +1,87 @@
+.task-card {
+    background: white;
+    padding: 1rem;
+    border-radius: 12px;
+    margin-bottom: 1rem;
+    box-shadow:
+        0 2px 8px rgba(0, 0, 0, 0.08);
+    transition: transform 0.2s;
+    cursor: grab;
+}
+
+.task-card:hover {
+    transform: translateY(-3px);
+}
+
+.task-card:active {
+    cursor: grabbing;
+}
+
+.actions {
+    display: flex;
+    gap: 0.5rem;
+    margin-top: 1rem;
+}
+
+button {
+    border: 0;
+    outline: 0;
+    padding: .6rem 1rem;
+    border-radius: 10px;
+    cursor: pointer;
+}
+
+.actions .delete,
+.reset {
+    background-color: rgb(201, 60, 60);
+    color: #fff;
+}
+
+.reset {
+    margin-bottom: 10px;
+}
+
+.actions .delete:hover {
+    opacity: .7;
+}
+
+.edit-task-input {
+    flex: 1;
+    padding: 0.9rem;
+    border-radius: 10px;
+    border: 1px solid #ddd;
+}
+
+.save-edit-title {
+    padding: 0.9rem 1.5rem;
+    margin-left: 10px;
+}
+
+.priority {
+    padding: 4px 8px;
+    border-radius: 8px;
+    font-size: 12px;
+    text-transform: uppercase;
+    margin-left: 10px;
+}
+
+.priority.high {
+    background: #ffe5e5;
+    color: #d11a2a;
+}
+
+.priority.medium {
+    background: #fff4d6;
+    color: #b7791f;
+}
+
+.priority.low {
+    background: #e6f7ff;
+    color: #1a73e8;
+}
+
+.due-date {
+    font-size: 12px;
+    color: #666;
+    margin-top: 14px;
+}
